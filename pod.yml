@@ -1,0 +1,13 @@
+apiVersion: v1
+kind : Pod
+metadata:
+  name: jenkins
+  ## namespaces: my-name
+  labels: 
+    my-pod: my-jenkins
+spec:
+  containers: 
+    - name: jenkins
+      image: jenkins/jenkins:latest
+    - name: tomcat
+      image: tomcat:latest
